@@ -1,8 +1,5 @@
 Courtesy of Sriram (sriramchaudhury@gmail.com)
 
-# Installation guide for ucca-app to install in ubuntu-20.04 desktop
-
-
 1. add path /usr/bin to PATH in the beginning so that it takes /usr/bin/curl for curl command instead of from anaconda envrironment
 
 	which curl should point to /usr/bin/curl
